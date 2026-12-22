@@ -21,7 +21,7 @@ Son números negativos: **entre más lejos del cero, peor señal**.
 
 - **En el dron:** el conector del receptor es diminuto y se zafa con un golpe. Debe entrar con un clic.
 - **El cable:** puede verse bien y estar roto por dentro. Si tienes otra antena, cámbiala.
-- **Que no quede tapada:** lejos del carbono, la batería y el transmisor de video.
+- **Que no quede tapada:** lejos del carbono, la batería y el transmisor de video. [Dónde ponerla](montar-antena.md).
 - **En el control:** que esté bien apretada.
 
 ## Si es un ajuste

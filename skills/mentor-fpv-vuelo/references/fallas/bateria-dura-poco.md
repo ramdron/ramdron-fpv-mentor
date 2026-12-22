@@ -27,10 +27,10 @@ Si tu dron está dentro de su rango, no está fallando: así vuelan los FPV.
 
 ## Si la batería es nueva
 
-1. **¿Carga completa?** Al terminar, cada celda debe marcar **4.2 V** (o 4.35 V si es LiHV y la cargaste en ese modo). Revisa que el cargador esté en el tipo de batería y número de celdas correctos, y que cargue con balanceo.
+1. **¿Carga completa?** Al terminar, todavía en el cargador, cada celda debe marcar **4.2 V** (o 4.35 V si es LiHV y la cargaste en ese modo). Revisa que el cargador esté en el tipo de batería y número de celdas correctos, y que cargue con balanceo.
 2. **El tamaño correcto.** Una batería muy chica para tu dron se vacía rápido y se calienta. Una muy grande pesa tanto que gastas más cargándola. Usa la que recomienda el fabricante del dron o del frame.
 3. **El peso.** Cámara de acción, soportes, GPS, protectores: todo suma. Cada gramo de más es tiempo de vuelo de menos.
-4. **Hélices y motores.** Hélices más agresivas (más paso o más palas) y motores de KV alto jalan más corriente. Si buscas tiempo, prueba hélices más suaves.
+4. **Hélices y motores.** Hélices más agresivas (más paso o más palas) y motores de [KV alto](elegir-motor.md) jalan más corriente. Si buscas tiempo, prueba hélices más suaves.
 5. **Cómo vuelas.** Ir a fondo todo el tiempo vacía la batería en la mitad del tiempo. Vuela un paquete tranquilo y compara.
 6. **El frío.** Con frío la LiPo entrega menos. Guárdala tibia antes de volar y empieza suave el primer minuto.
 
@@ -38,7 +38,7 @@ Si tu dron está dentro de su rango, no está fallando: así vuelan los FPV.
 
 Puede que la batería esté bien y el dron te avise antes de tiempo:
 
-- En Betaflight, pestaña **Power & Battery**, el aviso normal es **3.5 V** por celda. Si alguien lo subió, te va a pedir aterrizar con batería de sobra: [batería baja, tu dron te avisa solito](../trucos/bateria-baja.md).
+- En Betaflight, pestaña **Power & Battery**, el aviso normal es **3.5 V** por celda, medidos en vuelo. Si alguien lo subió, te va a pedir aterrizar con batería de sobra: [batería baja, tu dron te avisa solito](../trucos/bateria-baja.md).
 - Revisa que el **voltaje del OSD** coincida con el de un medidor o tu cargador. Si no coincide, ajusta la escala del voltímetro en esa misma pestaña.
 - Si el aviso solo parpadea al acelerar fuerte y se quita al soltar, todavía te queda un poco.
 
@@ -46,12 +46,14 @@ Puede que la batería esté bien y el dron te avise antes de tiempo:
 
 - Pon en el OSD los **mAh usados**. Al aterrizar, una batería sana debe haber dado cerca del 70 al 80 % de lo que dice su etiqueta.
 - Al cargarla, fíjate cuántos mAh le entraron: debe parecerse a lo que marcó el OSD.
-- En la pantalla de **STATS**, al desarmar, mira **MIN BATTERY**. Si siempre baja de 3.3 V por celda, estás volando de más y la vas a gastar.
+- En la pantalla de **STATS**, al desarmar, mira **MIN BATTERY**: es lo más bajo que llegó en vuelo, casi siempre al acelerar a fondo. Un bajón corto a 3.3 V por celda es normal. Si unos minutos después, **en reposo**, no sube de 3.5 V, estás volando de más y la vas a gastar.
 
 ## Ojo con esto
 
-- **No la exprimas** para ganar un minuto: bajarla de 3.3 V por celda la gasta mucho más rápido.
+- **No la exprimas** para ganar un minuto: si en vuelo marca 3.3 V por celda y no se recupera al soltar el gas, aterriza. Vaciarla de más seguido la gasta mucho más rápido.
 - Una batería gastada no se recupera. Retírala de los vuelos fuertes y úsala para pruebas o en el banco.
+
+Fuentes de los voltajes: Oscar Liang, [guía de LiPo](https://oscarliang.com/lipo-battery-guide/); código de Betaflight, [battery.c](https://github.com/betaflight/betaflight/blob/2026.12.2/src/main/sensors/battery.c#L288) y [osd.c](https://github.com/betaflight/betaflight/blob/2026.12.2/src/main/osd/osd.c#L688).
 
 ---
 Fuente: https://ramdron.com/ayuda/bateria-dura-poco/

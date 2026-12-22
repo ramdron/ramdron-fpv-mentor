@@ -35,6 +35,16 @@ Los nombres de los botones pueden cambiar un poco según la versión de Betaflig
 
 Si pegas un respaldo de otra versión (por ejemplo de 4.4 en 4.5), algunos comandos pudieron cambiar de nombre o ya no existir. Betaflight marca esas líneas con un error. Antes de guardar, revisa qué líneas fallaron y esos ajustes ponlos a mano en el Configurator.
 
+**Si pasas a Betaflight 2026.12**, varios ajustes regresan a los de fábrica: PID, puertos, telemetría y el acomodo del OSD. Los pasos oficiales:
+
+1. Saca tu respaldo con `diff all` y actualiza.
+2. Borra del respaldo la línea que empieza con `set trust_mag`.
+3. Pega el resto en la CLI y guarda.
+4. Mira en la pestaña **Puertos** que cada cosa esté en su lugar.
+5. Revisa el OSD y los PID antes de volar.
+
+Más detalles en las [notas de Betaflight 2026.12](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes).
+
 ## Repaso
 
 - `diff all` en la CLI, antes de actualizar.

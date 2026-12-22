@@ -19,7 +19,7 @@ Búscalo en el diagrama de tu controladora.
 ## El caso más fácil: otro UART
 
 1. Suelda los cables al UART libre: TX con RX, y RX con TX.
-2. En la pestaña **Puertos**, pon en el nuevo lo que tenías en el viejo.
+2. En la pestaña **Puertos**, pon en el nuevo lo que tenías en el viejo. En Betaflight 2026.12, cámbialo en la pestaña de esa pieza: Receptor, GPS, OSD o VTX.
 3. Apaga el viejo y guarda.
 
 ## Si era la señal de un motor

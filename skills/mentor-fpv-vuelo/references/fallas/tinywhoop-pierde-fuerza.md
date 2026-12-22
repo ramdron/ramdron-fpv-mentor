@@ -8,7 +8,7 @@
 2. **Mira la etiqueta.** Si dice **LiHV** o **4.35 V** y la cargas en 4.20 V, no pasa nada malo, pero vuelas con cerca del 90 % de su capacidad.
 3. **Mira el conector.** El **PH2.0** es el que más voltaje pierde. Si está flojo o negro, peor.
 4. **Quita adaptadores.** Cada conector de más le resta fuerza.
-5. **Revisa el aviso.** El de un dron grande, 3.5 V, suena muy pronto en un 1S.
+5. **Revisa el aviso.** El de un dron grande, 3.5 V en vuelo, suena muy pronto en un 1S, porque su voltaje se hunde más al acelerar.
 
 ## Cuál conector conviene
 
@@ -24,8 +24,8 @@ Cambiarlo es soldar dos cables. **Fíjate en el positivo y el negativo**, y mide
 
 Lo que cuenta es el voltaje **en reposo**, no el que ves al acelerar. Aterriza, espera unos 10 minutos y mide la batería:
 
-- **Entre 3.5 y 3.6 V:** aterrizaste a tiempo.
-- **Menos de 3.5 V:** la próxima vez aterriza antes.
+- **Entre 3.5 y 3.6 V en reposo:** aterrizaste a tiempo.
+- **Menos de 3.5 V en reposo:** la próxima vez aterriza antes.
 
 En el aire es normal ver cerca de 3.2 V al dar gas. Si vas empezando, aterriza antes de llegar ahí. Ya con esa medida, ajusta el aviso: [batería baja, tu dron te avisa solito](../trucos/bateria-baja.md).
 

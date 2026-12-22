@@ -34,7 +34,7 @@
 
 ## Nieve aunque estés cerca
 
-- **Cambia de canal.** Si hay más pilotos, cada quien en su canal, lo más separados posible (por ejemplo los de Raceband).
+- **Cambia de canal.** Si hay más pilotos, cada quien en su canal, lo más separados posible (por ejemplo los de Raceband): [qué canal usar](elegir-canal-video.md).
 - **Revisa la antena del dron** y la de las gafas: una antena rota da nieve hasta de cerca.
 - **No enciendas el dron en la mesa junto a otro** con el VTX en el mismo canal.
 

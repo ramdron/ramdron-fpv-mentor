@@ -38,7 +38,7 @@ Si usas otro sistema, revisa el manual de tu receptor: los parpadeos cambian.
 
 El enlace por radio funciona; lo que falla es la comunicación entre el receptor y la controladora.
 
-1. **Pestaña Puertos:** activa **Serial RX** en el UART donde soldaste el receptor. Guarda.
+1. **Pestaña Puertos:** activa **Serial RX** en el UART donde soldaste el receptor. Guarda. En Betaflight 2026.12, elige ese puerto en la pestaña **Receptor**.
 2. **Pestaña Receptor:** elige **Serial (via UART)** y el protocolo **CRSF**. Guarda.
 3. **Revisa el cableado:** el cable TX del receptor va al pad RX de la controladora, y el RX del receptor al TX. Van cruzados.
 4. **Revisa el voltaje:** casi todos los receptores se alimentan con 5 V.

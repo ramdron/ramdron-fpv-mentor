@@ -12,7 +12,7 @@ Un dron FPV no se queda quieto solo: si sueltas los sticks, el viento se lo llev
 ## Qué necesitas
 
 - Betaflight **2025.12** o más nuevo en tu controladora.
-- Un **módulo GPS** con buena señal de satélites.
+- Un **módulo GPS** con buena señal de satélites. Desde Betaflight 2026.12 también funciona con un sensor de flujo óptico, sin GPS.
 - De preferencia, **brújula** (magnetómetro): le ayuda a saber hacia dónde apunta.
 
 ## Cómo activarlo
@@ -35,7 +35,9 @@ Un dron FPV no se queda quieto solo: si sueltas los sticks, el viento se lo llev
 ## Ojo con esto
 
 - Son modos nuevos. Pruébalos bajito, con espacio y con el dedo listo en el switch para regresar a tu modo normal.
-- Sin GPS o con pocos satélites, Position Hold no funciona.
+- Si usas GPS y tienes pocos satélites, Position Hold no funciona.
+
+Fuente: [notas de Betaflight 2026.12](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes).
 
 ---
 Fuente: https://ramdron.com/trucos/position-hold/

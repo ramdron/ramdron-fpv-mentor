@@ -4,13 +4,13 @@
 
 ## Primero: mide cada celda
 
-Mide con un medidor de baterías o con el cargador, por el cable de balanceo. **No la pongas a cargar todavía.**
+Hazlo **en reposo**, con la batería desconectada del dron. Mide con un medidor de baterías o con el cargador, por el cable de balanceo. **No la pongas a cargar todavía.**
 
 | Qué ves | Qué hacer |
 |---|---|
 | **Inflada, golpeada o perforada** | A reciclar |
 | **Una celda en 0 V** | A reciclar |
-| Alguna bajo 3.0 V y **el cargador la rechaza** | A reciclar |
+| Alguna bajo 3.0 V en reposo y **el cargador la rechaza** | A reciclar |
 | Un poco baja, sana, y **el cargador sí la acepta** | Cárgala con cuidado, como dice abajo |
 
 Si te estás preguntando «¿todavía será segura?», lo más probable es que no.

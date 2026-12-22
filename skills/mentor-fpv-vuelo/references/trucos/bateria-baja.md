@@ -8,10 +8,12 @@ Si vuelas hasta que la batería se acaba, el dron se cae y la LiPo se daña. Bet
 
 ## Qué significa cada letrero
 
-- **LOW BATTERY:** cada celda bajó a **3.5 V**. Ya es hora de ir regresando.
-- **LAND NOW:** cada celda bajó a **3.3 V**. Aterriza ya.
+- **LOW BATTERY:** en ese momento, cada celda marca **3.5 V**. Ya es hora de ir regresando.
+- **LAND NOW:** en ese momento, cada celda marca **3.3 V**. Aterriza ya.
 
-Una LiPo llena anda en 4.2 V por celda. Betaflight multiplica el umbral por el número de celdas, así que funciona igual en 1S que en 6S.
+Es el voltaje **en vuelo**, con los motores jalando corriente. En reposo, la misma batería marca más.
+
+Una LiPo llena marca 4.2 V por celda en reposo. Betaflight multiplica el umbral por el número de celdas, así que funciona igual en 1S que en 6S.
 
 ## Por qué el letrero sale y se quita
 
@@ -39,18 +41,23 @@ save
 
 ## Después de aterrizar
 
-En la pantalla de estadísticas (STATS) del OSD te dice **MIN BATTERY**: lo más bajo que llegó el voltaje en el vuelo. Si ves que bajas mucho, aterriza antes la próxima vez.
+En la pantalla de estadísticas (STATS) del OSD te dice **MIN BATTERY**: lo más bajo que llegó el voltaje **en vuelo**, casi siempre al acelerar a fondo. Un bajón corto ahí es normal.
+
+Para saber si aterrizaste a tiempo, espera unos minutos y mide la batería **en reposo**. Lo ideal es que quede arriba de 3.5 a 3.6 V por celda. Si quedó más abajo, aterriza antes la próxima vez.
 
 ## Repaso
 
-- **LOW BATTERY** = 3.5 V por celda, ve regresando.
-- **LAND NOW** = 3.3 V por celda, aterriza ya.
+- **LOW BATTERY** = 3.5 V por celda en vuelo, ve regresando.
+- **LAND NOW** = 3.3 V por celda en vuelo, aterriza ya.
+- Ya en reposo, busca que quede arriba de 3.5 V por celda.
 - Si parpadea con el gas, te queda poquito.
 - Se ajusta en **Power & Battery** y en la **OSD**.
 
 Los nombres pueden cambiar un poco según la versión de Betaflight Configurator.
 
 ¿Y para guardarla? Si la dejas llena o vacía en el cajón se puede inflar: [mi batería se infló](../fallas/bateria-inflada.md).
+
+Fuentes: Oscar Liang, [guía de LiPo](https://oscarliang.com/lipo-battery-guide/); código de Betaflight, [battery.c](https://github.com/betaflight/betaflight/blob/2026.12.2/src/main/sensors/battery.c#L288) y [osd.c](https://github.com/betaflight/betaflight/blob/2026.12.2/src/main/osd/osd.c#L688).
 
 ---
 Fuente: https://ramdron.com/trucos/bateria-baja/

@@ -40,13 +40,13 @@
 - **S (4S, 6S)**: Número de celdas en serie. Cada celda da 3.7 V nominales: una 6S es de 22.2 V.
 - **mAh**: La capacidad de la batería. Más mAh es más tiempo de vuelo, pero también más peso.
 - **C (tasa de descarga)**: Qué tanta corriente puede entregar la batería respecto a su capacidad.
-- **Voltaje de almacenamiento**: Unos 3.8 V por celda. Así se guarda una LiPo si no vas a volar en varios días.
+- **Voltaje de almacenamiento**: Unos 3.8 V por celda en reposo. Así se guarda una LiPo si no vas a volar en varios días.
 - **Cargador balanceador**: Cargador que iguala el voltaje de todas las celdas. Es el único tipo que debes usar con LiPo.
 - **Sag**: La caída de voltaje al acelerar a fondo. Entre más vieja la batería, más sag.
 - **Li-Ion**: Batería de celdas cilíndricas. Da menos corriente que una LiPo pero dura más: se usa en long range.
 - **LiHV**: LiPo de alto voltaje: se carga a 4.35 V por celda en lugar de 4.2 V. Necesita un cargador con ese modo.
 - **Resistencia interna**: Qué tanto se opone la batería a entregar corriente. Sube con el uso; si una celda marca mucho más que las otras, la batería ya está cansada.
-- **Voltaje mínimo**: El punto en que debes aterrizar: alrededor de 3.5 V por celda. Bajar de ahí daña la batería.
+- **Voltaje mínimo**: El punto en que debes aterrizar: alrededor de 3.5 V por celda en vuelo. Si al medirla en reposo queda debajo de ahí, volaste de más.
 
 ## Control y radio
 

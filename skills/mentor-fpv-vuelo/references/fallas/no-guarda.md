@@ -2,9 +2,11 @@
 
 **Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
 
-**En corto:** Revisa la pestaña Puertos. Si en un mismo renglón activaste Configuration/MSP y Serial RX, chocan y Betaflight regresa todo a como estaba. Deja solo uno. Y si hiciste el cambio en el CLI, faltó escribir save.
+**En corto:** En versiones anteriores a Betaflight 2026.12, revisa la pestaña Puertos. Si en un mismo renglón activaste Configuration/MSP y Serial RX, chocan y Betaflight regresa todo a como estaba. Deja solo uno. Y si hiciste el cambio en el CLI, faltó escribir save.
 
 ## 1. Dos funciones en el mismo puerto
+
+**Esto es para versiones anteriores a 2026.12.** Desde esa, la pestaña Puertos solo se mira. Cada puerto se elige en la pestaña de lo que conectaste: Receptor, GPS, OSD o VTX ([notas de Betaflight 2026.12](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes)).
 
 Es el error más frecuente. Mucha gente cree que **Configuration/MSP** «prende» el puerto, y lo activa junto con lo que sí quería.
 

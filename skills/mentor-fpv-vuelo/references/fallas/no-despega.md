@@ -13,6 +13,7 @@
 | Los motores suben de vueltas, hace mucho viento hacia **arriba** y no se mueve | Hélices de cabeza o en el motor equivocado |
 | Se **arrastra** o da saltitos, pero no se levanta | Peso de más, batería débil o hélices muy chicas |
 | Despega con trabajo y **nunca sube más** aunque le des todo | El acelerador no llega al máximo o hay un límite en Betaflight |
+| Arma, los motores giran despacio y **no hace caso a los sticks** | Puede ser una falla de Betaflight con ExpressLRS: [cómo saberlo](#no-hace-caso-a-los-sticks) |
 | Antes volaba bien y **de repente** ya no | Batería gastada o una hélice o motor dañado en el último choque |
 
 ## 1. Las hélices
@@ -35,8 +36,16 @@ Compara con el dibujo de tu frame o con la pestaña **Motores** de Betaflight, q
 ## 3. Límites en Betaflight
 
 - En la pestaña de **PIDs y Rates** (el nombre cambia según la versión), revisa que no tengas un **límite de acelerador** (Throttle Limit) en algún porcentaje bajo, ni un **límite de salida de motores** (Motor Output Limit) por debajo del 100 %.
-- En esa misma pestaña, revisa que el **Throttle MID** y el **Throttle EXPO** no estén muy cambiados. Si no sabes qué traen, déjalos en los valores de fábrica.
+- En esa misma pestaña, revisa que el **Throttle MID** y el **Throttle EXPO** no estén muy cambiados. Si no sabes qué traen, déjalos en los valores de fábrica. [Para qué sirven](controlar-la-altura.md).
 - Si pusiste un **preset** para otro tamaño de dron, puede traer límites que no son para el tuyo: [presets](../trucos/presets.md).
+
+## No hace caso a los sticks
+
+Si usas **ExpressLRS con telemetría 1:4** y Betaflight **2025.12 a 2026.12.1**, hay una falla conocida: el dron arma, los motores se quedan girando despacio y no responde. Se arregla con la [2026.12.2](https://github.com/betaflight/betaflight/releases/tag/2026.12.2) o una más nueva ([detalle del arreglo](https://github.com/betaflight/betaflight/pull/16157)).
+
+La telemetría se ve en el menú **ExpressLRS** de tu radio, en **Telem Ratio**. Antes de actualizar, guarda tu [respaldo](../trucos/respaldo-diff.md).
+
+¿No es tu caso? Revisa que los sticks se muevan en la pestaña Receptor: [mi control no enlaza](no-enlaza.md).
 
 ## 4. Peso y batería
 

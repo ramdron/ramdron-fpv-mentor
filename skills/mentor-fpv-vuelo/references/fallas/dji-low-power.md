@@ -16,9 +16,9 @@ Los datos y el aviso de armado van por los mismos cables. Por eso, al arreglar u
 ## Cómo arreglarlo
 
 1. **El conector de 6 cables.** Entre la controladora y la unidad deben estar **RX** y **TX**. Compara el orden con el diagrama de tu controladora: a veces no coincide aunque el conector entre.
-2. **El puerto.** En la pestaña **Puertos**, el UART de la unidad debe tener activado **MSP** y, en **Peripherals**, **VTX (MSP + DisplayPort)**.
+2. **El puerto.** En la pestaña **Puertos**, el UART de la unidad debe tener activado **MSP** y, en **Peripherals**, **VTX (MSP + DisplayPort)**. En Betaflight 2026.12, elige el puerto y el protocolo en la pestaña **OSD**.
 3. **El formato.** En la pestaña **OSD**, elige **HD**.
-4. **¿Más fácil?** En **Presets**, busca **osd for dji**, elige el número de tu UART y aplícalo.
+4. **¿Más fácil?** En **Presets**, busca **osd for dji**, elige el número de tu UART y aplícalo. Para Betaflight 2026.12 no existe ese preset: usa el paso 2.
 5. **¿Usas ExpressLRS u otro receptor?** El cable **SBUS** del conector no te hace falta. Quítalo para que no estorbe.
 
 ¿Los datos siguen sin salir? Está paso a paso en [no me salen los datos en las gafas](osd-no-sale.md).

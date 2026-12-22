@@ -11,7 +11,7 @@ Tu dron recién armado vuela… como gelatina: tiembla, rebota y no se siente fi
 - Ajustes listos de **vuelo (TUNE)**, **rates**, **filtros**, **VTX**, **modos**, **OSD** y más.
 - Los sube la comunidad y el equipo de Betaflight los **revisa antes de publicarlos**.
 - Cada uno dice si es **OFFICIAL**, **COMMUNITY** o **EXPERIMENTAL**.
-- Cada preset es para una **versión de Betaflight** (4.3, 4.4, 4.5…). La pestaña existe desde la 4.3.
+- Cada preset es para una **versión de Betaflight** (4.5, 2025.12, 2026.12…). La pestaña existe desde la 4.3.
 
 ## 1. Antes del primer clic: respaldo
 

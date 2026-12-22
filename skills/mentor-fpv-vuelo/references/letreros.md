@@ -6,8 +6,8 @@ Busca por el texto que sale en las gafas. Algunos cambian de nombre según la ve
 
 Avisos que salen mientras vuelas. Los que parpadean son los urgentes.
 
-- **LOW BATTERY**: Cada celda bajó al voltaje de aviso (3.5 V de fábrica). **Qué hacer:** Ve regresando. Si se quita al soltar el gas, te queda tantito.
-- **LAND NOW**: La batería llegó al mínimo (3.3 V por celda de fábrica). **Qué hacer:** Aterriza ya. Seguir volando daña la LiPo y el dron se puede caer.
+- **LOW BATTERY**: En ese momento, cada celda bajó al voltaje de aviso (3.5 V en vuelo, de fábrica). **Qué hacer:** Ve regresando. Si se quita al soltar el gas, te queda tantito.
+- **LAND NOW**: En ese momento, la batería llegó al mínimo (3.3 V por celda en vuelo, de fábrica). **Qué hacer:** Aterriza ya. Seguir volando daña la LiPo y el dron se puede caer.
 - **FAIL SAFE** (también: !FS!, FAILSAFE): El dron dejó de recibir tu control y entró en failsafe. **Qué hacer:** Si recuperas la señal, retomas el control. Revisa tu enlace y tu antena al aterrizar.
 - **RSSI LOW**: La fuerza de la señal del control bajó del límite de aviso. **Qué hacer:** Regresa hacia ti o sube un poco. No te metas detrás de obstáculos.
 - **LINK QUALITY** (también: LQ): La calidad del enlace con tu control (LQ) bajó del límite de aviso. **Qué hacer:** Acércate. Si pasa siempre cerca, revisa la antena del receptor.

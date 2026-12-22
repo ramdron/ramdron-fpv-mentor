@@ -10,7 +10,7 @@ En tu cargador elige **Balance Charge**, no solo **Charge**. Conecta los dos: el
 
 ## 2. El conector blanco
 
-Las hélices lo cortan seguido. Si el cargador no ve una celda, busca un cable cortado o un pin doblado. Con un multímetro puedes medir cada celda en ese conector.
+Las hélices lo cortan seguido. Si el cargador no ve una celda, busca un cable cortado o un pin doblado: [se cortó el cable de balanceo](cable-de-balanceo.md). Con un multímetro puedes medir cada celda en ese conector.
 
 ## 3. Una celda cansada
 

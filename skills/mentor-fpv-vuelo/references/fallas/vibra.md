@@ -27,7 +27,7 @@ Vuela tranquilo unos 30 segundos, aterriza, **desconecta la batería** y toca lo
 - **Activa el filtro RPM.** Necesita DShot bidireccional: en Betaflight, pestaña **Motores**, activa **Bidirectional DShot**. Si después sale el letrero **DSHOT_TELEM** (o RPMFILTER), tus ESC no lo soportan o tienen que actualizar su firmware: [¿Qué significa este letrero?](../letreros.md).
 - **Carga un preset para tu tamaño de dron.** Los PID muy altos, sobre todo la **D**, hacen que los motores se calienten: corrigen hasta el ruido y nunca descansan. Un preset probado es el punto de partida seguro: [Presets: tu dron vuela mejor en 2 clics](../trucos/presets.md).
 - **¿Cambiaste algo y empezó?** Si moviste filtros o PID y desde ahí se calientan, regresa a tu respaldo: [respaldo con diff all](../trucos/respaldo-diff.md).
-- **Para ver el ruido de verdad**, graba el vuelo con la **Blackbox** y ábrelo en Blackbox Explorer.
+- **Para ver el ruido de verdad**, graba el vuelo con la **Blackbox** y ábrelo en la pestaña **Blackbox** de la app de Betaflight.
 
 ## Ojo con esto
 

@@ -23,7 +23,7 @@ Algunas controladoras hechas solo para video digital no traen el chip del OSD an
 ## Si tu video es digital
 
 1. **Los cables.** El TX de la unidad de video va al RX de la controladora, y el RX al TX. Van cruzados.
-2. **El puerto.** En la pestaña **Puertos**, elige **VTX (MSP + Displayport)** en ese UART. En Betaflight 2026.12 se elige desde la pestaña OSD.
+2. **El puerto.** En la pestaña **Puertos**, elige **VTX (MSP + Displayport)** en ese UART. En Betaflight 2026.12, elige el puerto y el protocolo en la pestaña **OSD**; ya no hace falta configurar el VTX para ver los datos.
 3. **El formato.** En la pestaña OSD, pon **Video Format** en **HD**.
 4. **Las gafas.** En las DJI FPV originales activa **Custom OSD**. En las Goggles 2, pon **Canvas Mode** en **HD OSD**.
 

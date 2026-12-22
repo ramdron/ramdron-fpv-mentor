@@ -2,7 +2,7 @@
 
 **En corto:** Está cayendo en el aire revuelto que dejan sus propias hélices. Baja avanzando un poco, no derechito. Si tiembla mucho, revisa hélices y tornillos antes de tocar los PIDs.
 
-¿Tiembla todo el tiempo, no solo al bajar? Entonces es [vibración](vibra.md).
+¿Tiembla todo el tiempo, no solo al bajar? Entonces es [vibración](vibra.md). ¿Solo en cierto punto del gas? [Tiembla a medio acelerador](tiembla-medio-acelerador.md).
 
 ## 1. Cambia cómo bajas
 

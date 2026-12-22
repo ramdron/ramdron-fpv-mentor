@@ -7,8 +7,8 @@
 1. **Batería.** Busca golpes, hoyos, hinchazón, calor o cables cortados, sobre todo el conector blanco. Si tiene algo, no la uses.
 2. **Antenas.** La del video y la del receptor, bien puestas y con el cable sano. Las de conector chiquito se zafan con cualquier golpe.
 3. **Hélices.** Si una tiene una **raya blanca** cerca del centro, cámbiala. Aunque la enderces, puede romperse en el aire.
-4. **Brazos y tornillos.** Dobla un poquito cada brazo con la mano para ver si tiene una fisura. Aprieta lo que esté flojo.
-5. **Motores.** Gíralos con el dedo, sin batería. Los cuatro deben girar igual de suave, sin rozar.
+4. **Brazos y tornillos.** Dobla un poquito cada brazo con la mano para ver si tiene una fisura: [se rompió un brazo](brazo-roto.md). Aprieta lo que esté flojo.
+5. **Motores.** Gíralos con el dedo, sin batería. Los cuatro deben girar igual de suave, sin rozar: [un motor se traba](motor-trabado.md).
 6. **Cables y capacitor.** Que nada cuelgue ni quede cerca de las hélices.
 
 ## Antes de alejarte

@@ -2,7 +2,7 @@
 
 **Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
 
-**En corto:** En la pestaña Puertos, elige el protocolo de tu transmisor, SmartAudio o Tramp. Después carga la VTX Table que da el fabricante. Sin esa tabla, Betaflight no sabe qué canales ni qué potencias tiene.
+**En corto:** En la pestaña Puertos (o en VTX, desde Betaflight 2026.12), elige el protocolo de tu transmisor, SmartAudio o Tramp. Después carga la VTX Table que da el fabricante. Sin esa tabla, Betaflight no sabe qué canales ni qué potencias tiene.
 
 Esto es para video **analógico y HDZero**. En DJI y Walksnail, el canal se cambia desde las gafas.
 
@@ -19,7 +19,7 @@ Conecta la batería, sin hélices y con la antena puesta. Abre la pestaña **Vid
 ## Cómo arreglarlo
 
 1. **El cable.** Debe haber uno de control entre el transmisor y un **TX** de la controladora. Muchos dicen SmartAudio, SA o IRC.
-2. **El puerto.** En la pestaña **Puertos**, en ese UART, elige en **Peripherals** **TBS SmartAudio** o **IRC Tramp**, según tu transmisor. Guarda.
+2. **El puerto.** En la pestaña **Puertos**, en ese UART, elige en **Peripherals** **TBS SmartAudio** o **IRC Tramp**, según tu transmisor. Guarda. En Betaflight 2026.12, elígelos en la pestaña **VTX**.
 3. **La tabla.** Búscala en la página del fabricante con el modelo exacto. En **Video Transmitter**, cárgala con **Load from file** y guarda.
 4. **Desconecta todo y vuelve a conectar.** Algunos cambios entran hasta que reinicia.
 

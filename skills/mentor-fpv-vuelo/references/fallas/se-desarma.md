@@ -38,7 +38,7 @@
 
 ## Cómo saber el motivo exacto
 
-- Al desarmar, Betaflight guarda el motivo. Si grabaste con la **Blackbox**, ábrela en Blackbox Explorer: el evento de desarme dice por qué fue.
+- Al desarmar, Betaflight guarda el motivo. Si grabaste con la **Blackbox**, ábrela en la pestaña **Blackbox** de la app de Betaflight: el evento de desarme dice por qué fue.
 - Si se reinició la controladora, en la grabación de las gafas verás que el OSD desaparece y vuelve a empezar.
 
 ## Ojo con esto

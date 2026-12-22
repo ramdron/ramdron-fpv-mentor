@@ -34,7 +34,7 @@ Los nombres de las opciones pueden cambiar un poco según la versión de Betafli
 
 ## Error 2: GPS Rescue sin satélites
 
-Si eliges GPS Rescue, espera **8 satélites o más** antes de armar (10 es mejor). Míralo en el OSD. Sin satélites no hay punto de casa y el dron no sabe a dónde regresar. Pruébalo primero con un switch, cerca y sobre pasto. Más detalles en [GPS Rescue](gps-rescue.md).
+**Espera 10 satélites o más antes de armar.** De fábrica, Betaflight te deja armar con 8, pero entre más tengas, más seguro es el regreso. Míralo en el OSD. Sin satélites no hay punto de casa y el dron no sabe a dónde regresar. Pruébalo primero con un switch, cerca y sobre pasto. Más detalles en [GPS Rescue](gps-rescue.md).
 
 ## Error 3: no probarlo
 
@@ -49,7 +49,7 @@ Si viste todo eso, tu failsafe funciona.
 
 - Receptor que se calla al perder la señal.
 - Etapa 2 bien elegida: Drop sin GPS, GPS Rescue con GPS.
-- 8 satélites o más antes de armar si usas GPS Rescue.
+- 10 satélites o más antes de armar si usas GPS Rescue.
 - La prueba sin hélices, hecha.
 
 Fuentes: documentación de Betaflight sobre [Failsafe](https://betaflight.com/docs/wiki/guides/current/Failsafe) y [GPS Rescue](https://betaflight.com/docs/wiki/guides/current/GPS-Rescue).

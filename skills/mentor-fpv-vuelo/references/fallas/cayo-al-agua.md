@@ -25,7 +25,7 @@
 
 ## Para la próxima
 
-Hay un barniz de silicón para placas (conformal coating) que las protege del pasto mojado y de salpicaduras. No las hace sumergibles. Si lo usas, no tapes el USB, el botón BOOT, los conectores, la cámara ni el hoyito del barómetro.
+Hay un barniz de silicón para placas (conformal coating) que las protege del pasto mojado y de salpicaduras. No las hace sumergibles. [Cómo ponerlo](proteger-del-agua.md). Si lo usas, no tapes el USB, el botón BOOT, los conectores, la cámara ni el hoyito del barómetro.
 
 ## Ojo con esto
 

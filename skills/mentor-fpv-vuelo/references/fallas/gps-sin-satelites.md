@@ -14,7 +14,7 @@
 ## Si está en gris
 
 1. **Cables cruzados.** El TX del GPS va al RX de la controladora, y el RX al TX.
-2. **Puerto.** En la pestaña **Puertos**, elige **GPS** en **Sensor Input**, a **57600**.
+2. **Puerto.** En la pestaña **Puertos**, elige **GPS** en **Sensor Input**, a **57600**. En Betaflight 2026.12, elige el puerto en la pestaña **GPS**.
 3. **Pestaña GPS.** Actívalo con protocolo **UBLOX** y configuración automática.
 4. **Corriente.** Algunas controladoras no le dan corriente al GPS solo con USB. El pad **4V5** sí prende con USB.
 5. **¿Se desactiva solo al guardar?** El firmware se cargó sin GPS. Cárgalo otra vez con esa opción.
@@ -30,8 +30,7 @@
 
 ## Ojo con esto
 
-- No confíes en [GPS Rescue](../trucos/gps-rescue.md) con menos de **10 satélites**. El punto de regreso puede quedar mal.
-- Espera a tener los satélites **antes** de armar.
+- Si usas [GPS Rescue](../trucos/gps-rescue.md): **espera 10 satélites o más antes de armar.** De fábrica, Betaflight te deja armar con 8, pero entre más tengas, más seguro es el regreso. Con menos, el punto de regreso puede quedar mal.
 - Si esperas con la batería puesta, pon el VTX en potencia baja: quieto se calienta rápido.
 
 Fuentes: Betaflight, [GPS](https://betaflight.com/docs/wiki/guides/current/Gps) y [GPS Rescue](https://betaflight.com/docs/wiki/guides/current/GPS-Rescue); Oscar Liang, [prueba del Explorer LR4 con O4](https://oscarliang.com/flywoo-explorer-lr4-o4-wide/).

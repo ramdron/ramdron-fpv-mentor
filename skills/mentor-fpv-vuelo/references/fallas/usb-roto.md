@@ -35,7 +35,7 @@ Si no tienes con qué hacerlo o la placa tiene más daños, cambiar la controlad
 
 - Sostén el conector con los dedos al meter y sacar el cable, y nunca jales del cable.
 - Un cable USB **en ángulo** o un adaptador magnético que pase datos le quitan esfuerzo al puerto.
-- **Activa MSP en un puerto libre desde ahora**, mientras el USB sirve. Si un día se rompe, ya tienes por dónde entrar.
+- **Activa MSP en un puerto libre desde ahora**, mientras el USB sirve. Si un día se rompe, ya tienes por dónde entrar. En Betaflight 2026.12 se hace en la CLI: si tu puerto libre es el 3, escribe `set msp_1_uart = UART3` y luego `save`.
 
 ## Ojo con esto
 

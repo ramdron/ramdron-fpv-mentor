@@ -9,6 +9,7 @@
 | **1S, 4S, 6S** | El número de celdas |
 | **3.7 V** por celda | Modo **LiPo**: llega a 4.20 V |
 | **LiHV**, **3.8 V** o **4.35 V** por celda | Modo **LiHV**: llega a 4.35 V |
+| **Li-ion**, 18650 o 21700 | Modo **Li-ion**: [cómo cargarla](cargar-li-ion.md) |
 
 El total de la etiqueta suma las celdas. Una 4S normal dice 14.8 V: son 4 por 3.7.
 
