@@ -1,5 +1,7 @@
 # Se voltea al despegar
 
+**Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
+
 **En corto:** Casi nunca son los PIDs, es el armado. Revisa tres cosas, en este orden. Primero, las hélices. Luego, que ningún motor gire al revés. Al final, que la controladora no esté girada.
 
 ## Por qué pasa

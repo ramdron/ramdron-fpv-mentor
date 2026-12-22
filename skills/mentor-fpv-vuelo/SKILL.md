@@ -55,31 +55,33 @@ guía.
 | Pregunta por costos, kits, drones DJI armados, Mode 1 o 2, ELRS, niños o mascotas | `references/mas-casos.md` |
 | Dice un letrero de sus gafas | `references/letreros.md` |
 | No entiende una palabra | `references/glosario.md` |
-| Tiene una falla | la tabla de abajo, en `references/fallas/` |
-| Quiere configurar algo | la tabla de abajo, en `references/trucos/` |
+| Tiene una falla o va a reparar algo | la lista de fallas de abajo, en `references/fallas/` |
+| Quiere configurar algo | la lista de abajo, en `references/trucos/` |
 
-| Falla | Archivo | | Configurar | Archivo |
-|---|---|---|---|---|
-| No arma | `no-arma.md` | | Modos Angle, Horizon, Acro | `modos-de-vuelo.md` |
-| Motores no giran | `motores-no-giran.md` | | Rates | `rates.md` |
-| No despega | `no-despega.md` | | Presets | `presets.md` |
-| Se voltea al despegar | `se-voltea.md` | | Respaldo con diff all | `respaldo-diff.md` |
-| Se va de lado | `se-va-de-lado.md` | | Failsafe | `failsafe.md` |
-| Se apaga en el aire | `se-desarma.md` | | Aviso de batería baja | `bateria-baja.md` |
-| Vibra o motores calientes | `vibra.md` | | Modo tortuga | `modo-tortuga.md` |
-| Control no enlaza | `no-enlaza.md` | | Encontrar el dron perdido | `dshot-beacon.md` |
-| Sin video | `sin-video.md` | | GPS Rescue | `gps-rescue.md` |
-| Rayas o nieve | `rayas-nieve.md` | | Position Hold | `position-hold.md` |
-| Pita | `pita.md` | | Airmode | `airmode.md` |
-| Batería dura poco | `bateria-dura-poco.md` | | | |
-| Batería inflada | `bateria-inflada.md` | | | |
+**Fallas y reparaciones** (`references/fallas/`)
+
+| Tema | Qué le pasa y su archivo |
+|---|---|
+| Antes de despegar | No arma `no-arma.md` · Motores no giran `motores-no-giran.md` · Arma pero no despega `no-despega.md` · Se voltea **al despegar** `se-voltea.md` |
+| En el aire | Se va de lado `se-va-de-lado.md` · Se apaga o se desarma `se-desarma.md` · Se voltea de golpe **al acelerar**, desync `se-voltea-en-el-aire.md` · Sube solo o no quiere bajar `sube-solo.md` · Tiembla solo al bajar `tiembla-al-bajar.md` · Vibra, o queman **los cuatro** motores `vibra.md` · Quema **un solo** motor `un-motor-quema.md` · El GPS no encuentra satélites `gps-sin-satelites.md` |
+| Control y receptor | No enlaza `no-enlaza.md` · Perdió alcance `perdi-alcance.md` · «Telemetry Lost» `telemetry-lost.md` · Los sticks no llegan a 1000 y 2000 `sticks-no-llegan.md` · Actualizar el receptor ELRS, o ya no responde `actualizar-elrs.md` · No aparece el Wi-Fi del receptor `elrs-wifi-no-aparece.md` · El menú de ELRS se queda en «Loading» `elrs-loading.md` |
+| Video y gafas | Sin video `sin-video.md` · Rayas o nieve `rayas-nieve.md` · Hay video, pero sin datos (OSD) `osd-no-sale.md` · DJI en Low Power Mode `dji-low-power.md` · El VTX se calienta o se apaga en la mesa `vtx-se-calienta.md` · No cambia canal o potencia `vtx-no-cambia-canal.md` · Video como gelatina `video-gelatina.md` · Gafas empañadas `gafas-se-empanan.md` |
+| Batería y sonidos | Dura poco `bateria-dura-poco.md` · Un Tinywhoop pierde fuerza `tinywhoop-pierde-fuerza.md` · Inflada `bateria-inflada.md` · Muy baja, no carga `bateria-muy-baja.md` · Celdas disparejas `celdas-disparejas.md` · Cómo cargarla `cargar-lipo.md` · El voltaje en las gafas no es el real `voltaje-no-coincide.md` · Pita y no sabe por qué `pita.md` · El buzzer no suena `buzzer-no-suena.md` |
+| Golpes, agua y cortos | Chocó: qué revisar `despues-de-un-choque.md` · Cayó al agua `cayo-al-agua.md` · Salió humo, o batería al revés `salio-humo.md` · Se rompió el USB `usb-roto.md` |
+| Soldar y reparar | La soldadura no pega `soldadura-no-pega.md` · Pad arrancado `pad-arrancado.md` · Conector de antena arrancado `antena-arrancada.md` · Dónde va el capacitor `poner-capacitor.md` |
+| Computadora y Betaflight | No reconoce el dron `pc-no-lo-reconoce.md` · No guarda los cambios `no-guarda.md` · No detecta el giroscopio `no-detecta-giroscopio.md` · ESC Configurator no lee los ESC `no-lee-esc.md` · «E 100%» en Motores (RPM) `error-rpm.md` |
+
+Si dos quedan cerca, fíjate en **cuándo** pasa: al despegar, al acelerar, al bajar o en la mesa. Si hubo humo, golpe a la
+batería o agua, empieza por ese archivo aunque pregunten por otra falla.
+
+**Configurar** (`references/trucos/`): Modos Angle, Horizon, Acro `modos-de-vuelo.md` · Rates `rates.md` · Presets `presets.md` · Respaldo con `diff all` `respaldo-diff.md` · Failsafe `failsafe.md` · Aviso de batería baja `bateria-baja.md` · Modo tortuga `modo-tortuga.md` · Encontrar el dron perdido `dshot-beacon.md` · GPS Rescue `gps-rescue.md` · Position Hold `position-hold.md` · Airmode `airmode.md`
 
 ## Lo que le toca a otro módulo
 
 Grabar, editar y publicar los vuelos (qué cámara poner, ajustes de grabación, color, estabilizar, exportar, títulos) es del
 **RamDron FPV Mentor · Video**. Si preguntan eso, contesta lo básico en corto y di en una línea que ese mentor lo ve a
 fondo, por si lo quiere instalar. Lo que es del dron sigue siendo tuyo: si el video tiembla por hélices, motores o un marco
-flojo, es `vibra.md`. Si ya tiene la ficha de ese módulo, úsala.
+flojo, es `vibra.md` o `video-gelatina.md`. Si ya tiene la ficha de ese módulo, úsala.
 
 ## Cómo diagnosticar
 

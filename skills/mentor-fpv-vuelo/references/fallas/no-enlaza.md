@@ -1,5 +1,7 @@
 # Mi control no enlaza
 
+**Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
+
 **En corto:** Mira el LED del receptor. Si no queda fijo, el control y el receptor no están enlazados. Si queda fijo pero los sticks no se mueven en Betaflight, falta configurar el puerto del receptor.
 
 ## Primero: mira el LED del receptor

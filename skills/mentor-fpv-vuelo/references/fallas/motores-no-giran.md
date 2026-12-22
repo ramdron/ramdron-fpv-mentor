@@ -1,5 +1,7 @@
 # Los motores no giran
 
+**Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
+
 **En corto:** Prueba los motores uno por uno desde la pestaña Motores de Betaflight, sin hélices y con batería. Si ahí giran, es configuración; si uno no gira, es ese motor, su soldadura o su ESC.
 
 ## Primero: escucha los tonos al conectar la batería

@@ -13,6 +13,9 @@ tus datos a nadie.
 | **Vuelo** (`mentor-fpv-vuelo`) | Quien va empezando a volar | «¿Qué dron compro para empezar?», «mi dron no arma», «vibra y los motores salen calientes», «¿qué practico hoy?» |
 | **Video** (`mentor-fpv-video`) | Quien graba y publica sus vuelos | «Mi video sale tembloroso», «¿qué cámara le pongo?», «se ve pixelado en Instagram», «dame un título para este vuelo» |
 
+El de Vuelo trae guías para **49 fallas y reparaciones** (no arma, un motor quema, cayó al agua, salió humo, el receptor no
+responde, soldaduras…), 11 ajustes de Betaflight y 49 letreros de las gafas.
+
 Puedes instalar uno o los dos. Si tienes los dos, comparten tu ficha y cada uno te avisa cuando la duda le toca al otro.
 
 ## Qué lo hace distinto
@@ -77,6 +80,9 @@ send your data anywhere.
 |---|---|---|
 | **Vuelo** (flight, `mentor-fpv-vuelo`) | People who are starting to fly | "Which drone should I buy first?", "my drone won't arm", "it vibrates and the motors come back hot", "what should I practice today?" |
 | **Video** (`mentor-fpv-video`) | People who record and publish their flights | "My footage is shaky", "which camera should I mount?", "it looks pixelated on Instagram", "give me a title for this flight" |
+
+The flight module has guides for **49 faults and repairs** (won't arm, one hot motor, water, smoke, dead receiver,
+soldering…), 11 Betaflight settings and 49 goggle messages.
 
 You can install one or both. With both, they share your profile and each one tells you when a question belongs to the other.
 

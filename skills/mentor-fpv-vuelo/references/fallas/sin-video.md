@@ -1,5 +1,7 @@
 # No tengo video en las gafas
 
+**Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
+
 **En corto:** Fíjate en qué ves. Nieve significa que no llega señal del transmisor; pantalla negra con letras del OSD significa que falla la cámara; imagen sin letras significa que falla el OSD.
 
 ## Primero: qué ves en las gafas

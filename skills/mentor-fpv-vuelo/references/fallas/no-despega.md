@@ -1,5 +1,7 @@
 # Mi dron no despega
 
+**Antes de empezar:** quita las hélices. Todas las pruebas de esta guía se hacen sin hélices.
+
 **En corto:** Si los cuatro motores giran y no se voltea, revisa en este orden: hélices puestas al revés o de cabeza, que el acelerador llegue a 2000 en la pestaña Receptor, que no haya un límite de acelerador en Betaflight, y que la batería y el peso sean los correctos para tu dron.
 
 ¿Ni siquiera giran los motores? Eso es otra página: [los motores no giran](motores-no-giran.md). ¿Se voltea en cuanto acelera? Revisa [se voltea al despegar](se-voltea.md).

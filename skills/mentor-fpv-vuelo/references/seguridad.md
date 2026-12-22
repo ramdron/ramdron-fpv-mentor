@@ -24,7 +24,7 @@ Si pierde el video o el control: baja el acelerador y desarma. Mejor un choque c
 | 3.8 V | Para guardarla (storage) |
 | 3.5 V | Ve regresando |
 | 3.3 V | Aterriza ya |
-| Menos de 3.0 V | Dañada: no la cargues |
+| Menos de 3.0 V | Casi siempre dañada. Si el cargador la rechaza, está inflada o una celda marca 0 V, a reciclar. Nunca la fuerces: [qué revisar](fallas/bateria-muy-baja.md) |
 
 - Carga **con alguien presente**, sobre algo que no arda, en el modo y número de celdas correctos.
 - A 1C salvo que la etiqueta permita más: una de 1500 mAh se carga a 1.5 A.
