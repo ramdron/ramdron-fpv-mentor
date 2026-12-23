@@ -38,7 +38,7 @@ Betaflight cuenta las celdas al conectar la batería. Una 6S medio vacía le pue
 - Pon en las gafas el **voltaje por celda** y los **mAh usados**. Juntos dicen mejor cuándo volver.
 - Ya con el número bueno, revisa tu aviso: [batería baja](../trucos/bateria-baja.md).
 
-Fuentes: Oscar Liang, [calibrar voltaje y corriente](https://oscarliang.com/current-sensor-calibration/) y [corregir el voltaje del OSD](https://oscarliang.com/fix-wrong-voltage-betaflight/); código de Betaflight, [battery.c](https://github.com/betaflight/betaflight/blob/master/src/main/sensors/battery.c#L195).
+Fuentes: Oscar Liang, [calibrar voltaje y corriente](https://oscarliang.com/current-sensor-calibration/) y [corregir el voltaje del OSD](https://oscarliang.com/fix-wrong-voltage-betaflight/); código de Betaflight, [battery.c](https://github.com/betaflight/betaflight/blob/2026.12.2/src/main/sensors/battery.c#L205).
 
 ---
 Fuente: https://ramdron.com/ayuda/voltaje-no-coincide/

@@ -18,7 +18,7 @@ Avisos que salen mientras vuelas. Los que parpadean son los urgentes.
 - **CORE** (también: CORE TEMP): La controladora (FC) está muy caliente. **Qué hacer:** Aterriza y deja que se enfríe. Revisa que le llegue aire.
 - **CPU OVERLOAD**: El procesador de la controladora va al límite. **Qué hacer:** Baja la frecuencia del PID loop o apaga funciones que no uses.
 - **HEADFREE**: Tienes activo el modo Headfree. **Qué hacer:** Si no lo querías, quítalo del switch en la pestaña Modos.
-- *** * * *** (también: VISUAL BEEPER): Es el buzzer visual: el dron está pitando (batería, beacon o un aviso). **Qué hacer:** Fíjate en los otros letreros para saber por qué pita.
+- **`* * * *`** (también: VISUAL BEEPER): Es el buzzer visual: el dron está pitando (batería, beacon o un aviso). **Qué hacer:** Fíjate en los otros letreros para saber por qué pita.
 
 ## GPS Rescue y Position Hold
 
